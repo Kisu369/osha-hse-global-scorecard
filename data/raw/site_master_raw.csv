@@ -1,0 +1,57 @@
+Site_ID,Site_Name,Region,Country,ISO3,City,Latitude,Longitude,Facility_Type,Regulatory_Framework,Native_Denominator,Headcount,Base_Risk_Profile
+NA-US-01,Houston Gulf Refinery & Logistics,NA,United States,USA,"Houston, TX",29.7604,-95.3698,Chemical & Refining,OSHA 29 CFR 1904,200000,480,1.35
+NA-US-02,Chicago Midwest Fulfillment Hub,NA,United States,USA,"Chicago, IL",41.8781,-87.6298,Distribution Center,OSHA 29 CFR 1904,200000,620,1.15
+NA-US-03,Detroit Precision Assembly Plant,NA,United States,USA,"Detroit, MI",42.3314,-83.0458,Heavy Manufacturing,OSHA 29 CFR 1904,200000,740,1.45
+NA-US-04,Phoenix Semiconductor Cleanroom,NA,United States,USA,"Phoenix, AZ",33.4484,-112.0740,High-Tech Fab,OSHA 29 CFR 1904,200000,510,0.72
+NA-US-05,Atlanta Southeast Cold Chain,NA,United States,USA,"Atlanta, GA",33.7490,-84.3880,Cold Logistics,OSHA 29 CFR 1904,200000,390,1.18
+NA-US-06,Seattle Port Terminal Operations,NA,United States,USA,"Seattle, WA",47.6062,-122.3321,Marine Terminal,OSHA 29 CFR 1917,200000,340,1.32
+NA-US-07,Dallas Regional Distribution Hub,NA,United States,USA,"Dallas, TX",32.7767,-96.7970,Distribution Center,OSHA 29 CFR 1904,200000,530,0.98
+NA-US-08,Pittsburgh Steel & Fabrication,NA,United States,USA,"Pittsburgh, PA",40.4406,-79.9959,Heavy Manufacturing,OSHA 29 CFR 1904,200000,410,1.58
+NA-US-09,Charlotte Packaging & Converting,NA,United States,USA,"Charlotte, NC",35.2271,-80.8431,Light Manufacturing,OSHA 29 CFR 1904,200000,295,0.92
+NA-US-10,Denver Mountain Fleet Depot,NA,United States,USA,"Denver, CO",39.7392,-104.9903,Fleet & Maintenance,OSHA 29 CFR 1904,200000,260,1.08
+NA-US-11,Newark Northeast Port Warehouse,NA,United States,USA,"Newark, NJ",40.7357,-74.1724,Distribution Center,OSHA 29 CFR 1904,200000,580,1.26
+NA-US-12,Los Angeles Intermodal Yard,NA,United States,USA,"Los Angeles, CA",34.0522,-118.2437,Intermodal Logistics,Cal/OSHA Title 8,200000,640,1.22
+NA-US-13,Columbus Automated Sortation,NA,United States,USA,"Columbus, OH",39.9612,-82.9988,Distribution Center,OSHA 29 CFR 1904,200000,450,0.85
+NA-US-14,Baton Rouge Specialty Chemicals,NA,United States,USA,"Baton Rouge, LA",30.4515,-91.1871,Chemical & Refining,OSHA PSM 1910.119,200000,370,1.52
+NA-CA-15,Toronto Ontario Assembly,NA,Canada,CAN,"Toronto, ON",43.6532,-79.3832,Light Manufacturing,OHSA Ontario / CCOHS,200000,430,0.88
+NA-CA-16,Vancouver Pacific Gateway,NA,Canada,CAN,"Vancouver, BC",49.2827,-123.1207,Marine Terminal,WorkSafeBC / CCOHS,200000,310,1.05
+NA-CA-17,Edmonton Energy Services Yard,NA,Canada,CAN,"Edmonton, AB",53.5461,-113.4938,Energy Services,Alberta OHS Code,200000,285,1.44
+NA-CA-18,Montreal Pharma & BioLab,NA,Canada,CAN,"Montreal, QC",45.5017,-73.5673,Pharma & R&D,CNESST Quebec,200000,320,0.70
+EM-UK-01,Birmingham Midlands Plant,EMEA,United Kingdom,GBR,Birmingham,52.4862,-1.8904,Heavy Manufacturing,UK HSE RIDDOR / ISO 45001,1000000,460,1.02
+EM-UK-02,London Thames Gateway Hub,EMEA,United Kingdom,GBR,London,51.5074,-0.1278,Distribution Center,UK HSE RIDDOR / ISO 45001,1000000,520,0.86
+EM-DE-03,Munich Industrial Automation,EMEA,Germany,DEU,Munich,48.1351,11.5820,Precision Manufacturing,DGUV / ISO 45001,1000000,590,0.74
+EM-DE-04,Hamburg North Sea Logistics,EMEA,Germany,DEU,Hamburg,53.5511,9.9937,Marine Terminal,DGUV / ISO 45001,1000000,410,1.12
+EM-NL-05,Rotterdam Europort Terminal,EMEA,Netherlands,NLD,Rotterdam,51.9244,4.4777,Chemical & Refining,Arbowet / ISO 45001,1000000,490,1.19
+EM-FR-06,Lyon Rhone Valley Components,EMEA,France,FRA,Lyon,45.7640,4.8357,Light Manufacturing,Code du Travail / ISO 45001,1000000,360,0.94
+EM-FR-07,Paris Roissy Air Cargo Hub,EMEA,France,FRA,Paris,48.8566,2.3522,Air Cargo Logistics,Code du Travail / ISO 45001,1000000,430,0.99
+EM-ES-08,Madrid Iberian Distribution,EMEA,Spain,ESP,Madrid,40.4168,-3.7038,Distribution Center,INSST PRL / ISO 45001,1000000,340,1.06
+EM-IT-09,Milan Lombardy Machinery,EMEA,Italy,ITA,Milan,45.4642,9.1900,Heavy Manufacturing,D.Lgs 81/08 / ISO 45001,1000000,380,1.24
+EM-PL-10,Warsaw Central Fulfillment,EMEA,Poland,POL,Warsaw,52.2297,21.0122,Distribution Center,PIP Poland / ISO 45001,1000000,540,1.30
+EM-PL-11,Wroclaw Battery Assembly,EMEA,Poland,POL,Wroclaw,51.1079,17.0385,High-Tech Fab,PIP Poland / ISO 45001,1000000,470,1.28
+EM-SE-12,Gothenburg Nordic Robotics,EMEA,Sweden,SWE,Gothenburg,57.7089,11.9746,Precision Manufacturing,AFS Sweden / ISO 45001,1000000,310,0.65
+EM-IE-13,Dublin Biopharma Operations,EMEA,Ireland,IRL,Dublin,53.3498,-6.2603,Pharma & R&D,HSA Ireland / ISO 45001,1000000,350,0.68
+EM-AE-14,Dubai Jebel Ali Logistics,EMEA,United Arab Emirates,ARE,Dubai,25.2048,55.2708,Marine Terminal,DM / OSHAD / ISO 45001,1000000,480,1.21
+EM-SA-15,Jubail Petrochemical Annex,EMEA,Saudi Arabia,SAU,Jubail,27.0112,49.6583,Chemical & Refining,Royal Commission HSE / ISO 45001,1000000,420,1.49
+EM-ZA-16,Johannesburg Mining Supply,EMEA,South Africa,ZAF,Johannesburg,-26.2041,28.0473,Heavy Manufacturing,OHSA SA / ISO 45001,1000000,390,1.55
+AP-SG-01,Singapore Jurong Chemical Hub,APAC,Singapore,SGP,Singapore,1.3521,103.8198,Chemical & Refining,SG MOM WSH Act,1000000,440,0.78
+AP-JP-02,Tokyo Keihin Automation,APAC,Japan,JPN,Tokyo,35.6762,139.6503,Precision Manufacturing,JISHA / MHLW,1000000,530,0.64
+AP-JP-03,Osaka Kansai Logistics,APAC,Japan,JPN,Osaka,34.6937,135.5023,Distribution Center,JISHA / MHLW,1000000,390,0.72
+AP-KR-04,Seoul Incheon Electronics,APAC,South Korea,KOR,Incheon,37.4563,126.7052,High-Tech Fab,KOSHA / SAPA,1000000,610,0.88
+AP-IN-05,Pune Chakan Automotive,APAC,India,IND,Pune,18.5204,73.8567,Heavy Manufacturing,Factories Act / DISH,1000000,720,1.42
+AP-IN-06,Chennai Sriperumbudur Plant,APAC,India,IND,Chennai,13.0827,80.2707,Heavy Manufacturing,Factories Act / DISH,1000000,650,1.36
+AP-IN-07,Bengaluru R&D & Testing Lab,APAC,India,IND,Bengaluru,12.9716,77.5946,Pharma & R&D,OSHWC Code / ISO 45001,1000000,410,0.80
+AP-IN-08,Mumbai Nhava Sheva CFS,APAC,India,IND,Mumbai,19.0760,72.8777,Marine Terminal,Dock Workers Safety Regs,1000000,490,1.50
+AP-CN-09,Shanghai Pudong Assembly,APAC,China,CHN,Shanghai,31.2304,121.4737,Precision Manufacturing,PRC Work Safety Law,1000000,780,1.09
+AP-CN-10,Shenzhen Baoan Electronics,APAC,China,CHN,Shenzhen,22.5431,114.0579,High-Tech Fab,PRC Work Safety Law,1000000,690,1.04
+AP-AU-11,Sydney Western Distribution,APAC,Australia,AUS,Sydney,-33.8688,151.2093,Distribution Center,SafeWork NSW WHS,1000000,350,0.90
+AP-AU-12,Perth Pilbara Logistics Base,APAC,Australia,AUS,Perth,-31.9505,115.8605,Energy Services,WorkSafe WA WHS,1000000,320,1.34
+AP-VN-13,Ho Chi Minh Industrial Park,APAC,Vietnam,VNM,Ho Chi Minh City,10.8231,106.6297,Light Manufacturing,MOLISA OSH Law,1000000,560,1.38
+AP-TH-14,Bangkok Eastern Seaboard,APAC,Thailand,THA,Bangkok,13.7563,100.5018,Light Manufacturing,DLPW OSH Act,1000000,470,1.25
+LA-MX-01,Monterrey Apodaca Plant,LATAM,Mexico,MEX,Monterrey,25.6866,-100.3161,Heavy Manufacturing,NOM-019-STPS,200000,580,1.39
+LA-MX-02,Guadalajara Electronics Park,LATAM,Mexico,MEX,Guadalajara,20.6597,-103.3496,High-Tech Fab,NOM-019-STPS,200000,440,0.96
+LA-MX-03,Mexico City Central Depot,LATAM,Mexico,MEX,Mexico City,19.4326,-99.1332,Distribution Center,NOM-030-STPS,200000,490,1.24
+LA-BR-04,Sao Paulo ABC Manufacturing,LATAM,Brazil,BRA,Sao Paulo,-23.5505,-46.6333,Heavy Manufacturing,Brazil NR-12 / eSocial,1000000,630,1.48
+LA-BR-05,Manaus Industrial Free Zone,LATAM,Brazil,BRA,Manaus,-3.1190,-60.0217,Light Manufacturing,Brazil NR-35 / eSocial,1000000,410,1.56
+LA-BR-06,Rio de Janeiro Offshore Base,LATAM,Brazil,BRA,Rio de Janeiro,-22.9068,-43.1729,Marine Terminal,Brazil NR-30 / ANP,1000000,360,1.41
+LA-CL-07,Santiago Andean Supply Hub,LATAM,Chile,CHL,Santiago,-33.4489,-70.6693,Energy Services,Ley 16.744 / SUSESO,1000000,330,1.14
+LA-CO-08,Bogota Andean Fulfillment,LATAM,Colombia,COL,Bogota,4.7110,-74.0721,Distribution Center,Decreto 1072 SG-SST,1000000,370,1.29

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OSHA &amp; HSE Global Compliance Scorecard &amp; Risk Map</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-brand">
+      <div class="brand-badge">HSE</div>
+      <div>
+        <h1>Multi-Region Regulatory Compliance &amp; Audit Scorecard</h1>
+        <p id="header-sub" class="subtitle">Standardized OSHA 29 CFR 1904 &amp; ISO 45001 Global BI Tracker</p>
+      </div>
+    </div>
+    <div class="topbar-controls">
+      <div class="rate-toggle" role="group" aria-label="Incident Rate Standard">
+        <button id="btn-osha" class="toggle-btn active" data-standard="osha">OSHA 200k (TRIR)</button>
+        <button id="btn-iso" class="toggle-btn" data-standard="iso">ISO 45001 1M (TRIFR)</button>
+      </div>
+      <div class="search-wrap">
+        <input id="site-search" type="search" placeholder="Search site, city, or standard..." aria-label="Search sites" />
+      </div>
+    </div>
+  </header>
+
+  <nav class="filter-bar">
+    <div class="filter-group">
+      <span class="filter-label">Region</span>
+      <div id="region-pills" class="pill-row"></div>
+    </div>
+    <div class="filter-group">
+      <span class="filter-label">Risk Tier</span>
+      <div id="tier-pills" class="pill-row"></div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- KPI Cards -->
+    <section id="kpi-grid" class="kpi-grid" aria-label="Global Key Performance Indicators"></section>
+
+    <!-- Primary BI Row: World Risk Map + Site Drilldown Drawer -->
+    <section class="grid-map-row">
+      <article class="card map-card">
+        <div class="card-header">
+          <div>
+            <h2>Global Facility Risk Map</h2>
+            <p class="card-sub">Bubble size = Headcount &bull; Color = Composite Risk Tier &bull; Click any facility for drilldown</p>
+          </div>
+          <div class="map-controls">
+            <button id="zoom-in" class="icon-btn" title="Zoom In">+</button>
+            <button id="zoom-out" class="icon-btn" title="Zoom Out">&minus;</button>
+            <button id="zoom-reset" class="icon-btn text-btn" title="Reset Map">Reset</button>
+          </div>
+        </div>
+        <div id="map-viewport" class="map-viewport">
+          <svg id="world-map" viewBox="0 0 1000 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Global facility compliance risk map"></svg>
+          <div id="map-tooltip" class="map-tooltip hidden"></div>
+        </div>
+        <div class="map-legend">
+          <span class="legend-item"><i class="dot critical"></i>Critical (&lt;55 or 2+ Crit CAPA)</span>
+          <span class="legend-item"><i class="dot high"></i>High (55-69.9 or 1 Crit CAPA)</span>
+          <span class="legend-item"><i class="dot moderate"></i>Moderate (70-84.9)</span>
+          <span class="legend-item"><i class="dot low"></i>Low (&ge;85)</span>
+        </div>
+      </article>
+
+      <aside id="drilldown-panel" class="card drilldown-card">
+        <div class="card-header">
+          <div>
+            <h2 id="drill-title">Regional Compliance Breakdown</h2>
+            <p id="drill-sub" class="card-sub">Select a site pin on the map or table to inspect facility metrics</p>
+          </div>
+          <button id="drill-clear" class="icon-btn text-btn hidden">All Sites</button>
+        </div>
+        <div id="drill-body" class="drill-body"></div>
+      </aside>
+    </section>
+
+    <!-- Secondary BI Row: Reporting Lag Reduction + Incident Trend -->
+    <section class="grid-charts-row">
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h2>Compliance Reporting Lag: Legacy Manual vs. VBA Automated</h2>
+            <p id="lag-sub" class="card-sub">Mean calendar days from month-end close to global BI reconciliation</p>
+          </div>
+        </div>
+        <div id="lag-chart" class="chart-box"></div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h2 id="trend-title">12-Month Standardized Incident Rate Trend</h2>
+            <p class="card-sub">Harmonized across NA (200k), EMEA (1M), APAC (1M), and LATAM (Mixed)</p>
+          </div>
+        </div>
+        <div id="trend-chart" class="chart-box"></div>
+      </article>
+    </section>
+
+    <!-- Bottom Tabbed Workbench: Site Scorecard | Audit & CAPA Queue | Regulatory Crosswalk -->
+    <section class="card workbench-card">
+      <div class="tab-header">
+        <div class="tabs" role="tablist">
+          <button class="tab-btn active" data-tab="sites">Site Compliance Leaderboard</button>
+          <button class="tab-btn" data-tab="audits">Audit &amp; CAPA Queue</button>
+          <button class="tab-btn" data-tab="domains">Control Domain Hotspots</button>
+          <button class="tab-btn" data-tab="crosswalk">Multi-Region Standardization Crosswalk</button>
+        </div>
+        <div id="table-count" class="table-count"></div>
+      </div>
+      <div id="tab-content" class="table-wrap"></div>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
